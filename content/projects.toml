@@ -1,0 +1,75 @@
+title = "Projects"
+description = "Research, collaborations, and selected work."
+
+[[categories]]
+id = "research"
+title = "Research"
+
+[[categories]]
+id = "applied-commissioned-projects"
+title = "Applied & Commissioned Projects"
+
+[[projects]]
+slug = "ai-companionship"
+category = "research"
+title = "Human–AI Relationships, Digital Leisure, and Emotional Wellbeing"
+date = "2026–Present"
+subtitle = "Graduate Research, University of Illinois Urbana-Champaign"
+detail_subtitle = "Graduate Research, University of Illinois Urbana-Champaign"
+image = "/projects/images/ai-companionship.png"
+image_alt = "Human–AI Relationships, Digital Leisure, and Emotional Wellbeing — illustrative project image"
+caption = "AI-generated thematic image."
+heading = "Research overview"
+points = ["Conduct qualitative research on how emerging AI technologies shape leisure experiences, emotional support, intimacy, and social relationships.", "Examine human–AI companionship through leisure and relationship-science perspectives, including self-disclosure, perceived responsiveness, intimacy development, and relationship labeling.", "Conduct digital ethnographic research across online communities centered on AI companionship and conversational AI."]
+
+[[projects]]
+slug = "ukrainian-volunteering"
+category = "research"
+title = "Ukrainian Refugee Volunteering and Leisure Project"
+date = "Feb–May 2026"
+subtitle = "Graduate Research, University of Illinois Urbana-Champaign | Supervisor: Monika Stodolska, Ph.D."
+detail_subtitle = "Graduate Research, University of Illinois Urbana-Champaign | Supervisor: Monika Stodolska, Ph.D."
+image = "/projects/images/ukrainian-volunteering.png"
+image_alt = "Ukrainian Refugee Volunteering and Leisure Project — illustrative project image"
+caption = "AI-generated thematic image."
+heading = "Research overview"
+points = ["Conducted a literature review on volunteering as leisure in the context of humanitarian support for Ukrainian refugees, synthesizing scholarship on serious and project-based leisure, active citizenship, volunteer motivation, satisfaction, and retention, and the effects of volunteering on individual and family life."]
+
+[[projects]]
+slug = "digital-nomad-families"
+category = "research"
+title = "Digital Nomad Families Project"
+date = "2025–Present"
+subtitle = "Graduate Research, University of Illinois Urbana-Champaign"
+detail_subtitle = "Graduate Research, University of Illinois Urbana-Champaign"
+image = "/projects/images/digital-nomad-families.png"
+image_alt = "Digital Nomad Families Project — illustrative project image"
+caption = "AI-generated thematic image."
+heading = "Research overview"
+points = ["Designed and conducted qualitative research on leisure, family relationships, mobility, and quality of life among digital nomad families.", "Conducted semi-structured interviews with members of 15 digital nomad families and analyzed data using reflexive thematic analysis.", "Developed scholarly outputs on home-making and belonging, family quality of life, and work–family boundaries."]
+
+[[projects]]
+slug = "foshan-heritage"
+category = "applied-commissioned-projects"
+title = "Regulations on the Protection of Intangible Cultural Heritage in Foshan"
+date = "Nov. 2020 – Feb. 2021"
+subtitle = "Commissioned by Foshan Municipal Bureau of Culture and Tourism"
+detail_subtitle = "Commissioned by: Foshan Municipal Bureau of Culture and Tourism | Principal Investigator: Huimei Liu"
+image = "/projects/images/foshan-heritage.png"
+image_alt = "Regulations on the Protection of Intangible Cultural Heritage in Foshan — illustrative project image"
+caption = "AI-generated thematic image."
+heading = "Project details"
+points = ["Collaborated with the Foshan Municipal Bureau of Culture and Tourism on the development of local regulations for intangible cultural heritage protection.", "Conducted field research on the preservation and transmission of more than 20 representative national-level intangible cultural heritage practices in Foshan.", "Contributed to research reports and policy recommendations that informed the drafting of proposed regulations for consideration by the Foshan Municipal People’s Congress."]
+
+[[projects]]
+slug = "grand-canal"
+category = "applied-commissioned-projects"
+title = "Interpretation System for the Grand Canal"
+date = "Jun. 2019 – Sep. 2019"
+subtitle = "Principal Investigator: Huimei Liu"
+detail_subtitle = "Principal Investigator: Huimei Liu"
+image = "/projects/images/grand-canal.png"
+image_alt = "Interpretation System for the Grand Canal — illustrative project image"
+caption = "AI-generated thematic image."
+heading = "Project details"
+points = ["Contributed to the development of a heritage interpretation system for the Grand Canal, with a particular focus on the perspectives and experiences of international visitors.", "Analyzed visitor reviews from Tripadvisor using qualitative text analysis and Leximancer, supplemented by field research.", "Synthesized findings on international visitors’ perceptions and interpretation needs and authored a chapter of the final project report."]

@@ -15,6 +15,7 @@ export interface Publication {
   authors: Author[];
   abstract?: string;
   journal?: string;
+  journalDisplay?: string;
   conference?: string;
   volume?: string;
   issue?: string;

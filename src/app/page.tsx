@@ -21,6 +21,7 @@ interface SectionConfig {
   filter?: string;
   limit?: number;
   content?: string;
+  compact?: boolean;
   publications?: Publication[];
   items?: NewsItem[];
 }
@@ -154,6 +155,7 @@ export default function Home() {
                         key={section.id}
                         content={section.content || ''}
                         title={section.title}
+                        compact={section.compact}
                       />
                     );
                   case 'publications':

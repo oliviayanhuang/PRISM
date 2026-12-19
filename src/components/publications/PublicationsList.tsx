@@ -228,7 +228,7 @@ export default function PublicationsList({ config, publications, embedded = fals
                                         ))}
                                     </p>
                                     <p className="text-sm font-medium text-neutral-800 dark:text-neutral-600 mb-3">
-                                        {pub.journal || pub.conference} {pub.year}
+                                        {pub.journalDisplay || pub.journal || pub.conference} {pub.year}
                                     </p>
 
                                     {pub.description && (

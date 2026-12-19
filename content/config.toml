@@ -1,5 +1,5 @@
 [site]
-title = "OLIVIA TEST 123456"
+title = "OLIVIA's HOME"
 description = "PhD student at the University of Illinois Urbana Champaign."
 favicon = "/favicon.svg"
 last_updated = "Jan 9, 2026"
@@ -8,28 +8,20 @@ last_updated = "Jan 9, 2026"
 name = "Olivia Yan Huang"
 title = "PhD Student"
 institution = "University of Illinois Urbana Champaign"
-avatar = "/bio.jpg"
+avatar = "/linkedin_headshot.jpeg"
 
 [social]
-# Contact information (leave blank or delete to hide)
-
 email = "yan65@illinois.edu"
 location = "Champaign, Illinois, USA"
 location_url = "https://maps.google.com"
-location_details = [
-  "Huff Hall",
-  "1206 S 4th St, Champaign"
-]
+location_details = ["Huff Hall", "1206 S 4th St, Champaign"]
 google_scholar = "https://scholar-google-com.proxy2.library.illinois.edu/citations?user=hVbnj3wAAAAJ&hl=zh-CN&gmla=AElLoL23q-D4s-UHLwH82jbVhBXf6vCG3-BSepRVJSwE8cNID1O_0fGsqBWkbLkvl1Q7uOo2UR43MKwP-KBTUkXj25Ig0LRz65mitepmw_dH3wwonWuW2TY"
-orcid = "https://orcid.org"
-github = "https://github.com"
-linkedin = "https://linkedin.com"
+orcid = "https://orcid.org/0000-0002-1435-8500"
+github = "https://github.com/oliviayanhuang"
+linkedin = "https://www.linkedin.com/in/yan-olivia-huang-665880341/"
 
 [features]
-# Show a like button on the about page
 enable_likes = true
-
-# Display all subpages on a single page
 enable_one_page_mode = false
 
 [[navigation]]
@@ -42,28 +34,22 @@ href = "/"
 title = "Publications"
 type = "page"
 target = "publications"
-href = "/publications"
+href = "/publications/"
 
 [[navigation]]
 title = "Teaching"
 type = "page"
 target = "teaching"
-href = "/teaching"
+href = "/teaching/"
 
 [[navigation]]
-title = "Awards"
-type = "page"
-target = "awards"
-href = "/awards"
+title = "Projects"
+type = "link"
+target = "projects"
+href = "/projects/"
 
 [[navigation]]
-title = "Services"
-type = "page"
-target = "services"
-href = "/services"
-
-[[navigation]]
-title = "CV"
-type = "page"
-target = "cv"
-href = "/cv"
+title = "Blog"
+type = "link"
+target = "blog"
+href = "/blog/"

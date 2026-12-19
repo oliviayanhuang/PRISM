@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
 
-export type Theme = 'light' | 'dark' | 'system';
+export type Theme = 'light' | 'dark' | 'system' | 'dopamine';
 
 interface ThemeStore {
   theme: Theme;
@@ -47,7 +47,7 @@ function getSystemPrefersDark(): boolean {
   return window.matchMedia('(prefers-color-scheme: dark)').matches;
 }
 
-export function resolveTheme(theme: Theme): 'light' | 'dark' {
+export function resolveTheme(theme: Theme): 'light' | 'dark' | 'dopamine' {
   if (theme === 'system') {
     return getSystemPrefersDark() ? 'dark' : 'light';
   }
@@ -58,7 +58,7 @@ function updateTheme(theme: Theme) {
   const effective = resolveTheme(theme);
   // Update DOM
   const root = document.documentElement;
-  root.classList.remove('light', 'dark');
+  root.classList.remove('light', 'dark', 'dopamine');
   root.classList.add(effective);
   root.setAttribute('data-theme', effective);
 }

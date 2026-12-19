@@ -2,11 +2,7 @@ type = "about"
 title = "About"
 
 [profile]
-research_interests = [
-  "Digital Leisure",
-  "Digital Nomadism",
-  "Leisure and Culture"
-]
+research_interests = ["Digital leisure", "Human–AI relationships and companionship", "Leisure and well-being", "Family leisure", "Digital nomadism"]
 
 [[sections]]
 id = "about"
@@ -17,13 +13,26 @@ title = "About"
 [[sections]]
 id = "featured_publications"
 type = "publications"
-title = "Selected Publications"
+title = "Latest Publications"
 filter = "selected"
-limit = 5
+limit = 2
+
+[[sections]]
+id = "conferences"
+type = "markdown"
+source = "conferences.md"
+title = "Conference Presentations"
+compact = true
+
+[[sections]]
+id = "manuscripts"
+type = "markdown"
+source = "manuscripts.md"
+title = "Manuscripts in Progress"
+compact = true
 
 [[sections]]
 id = "news"
 type = "list"
-title = "News"
 source = "news.toml"
-
+title = "News"

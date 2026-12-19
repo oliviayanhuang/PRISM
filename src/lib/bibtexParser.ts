@@ -43,7 +43,7 @@ export function parseBibTeX(bibtexContent: string): Publication[] {
     const tags = entry.entryTags;
 
     // Parse authors
-    const authors = parseAuthors(tags.author || '', authorName);
+    const authors = parseAuthors(tags.author || '', tags.highlight_author || authorName);
 
     // Parse year and month
     const year = parseInt(tags.year) || new Date().getFullYear();
@@ -68,7 +68,7 @@ export function parseBibTeX(bibtexContent: string): Publication[] {
       title: cleanBibTeXString(tags.title || 'Untitled'),
       authors,
       year,
-      month: monthMapping[tags.month?.toLowerCase()] ? String(month) : tags.month,
+      month: tags.sort_month || (monthMapping[tags.month?.toLowerCase()] ? String(month) : tags.month),
       type,
       status: 'published',
       tags: keywords,
@@ -77,6 +77,7 @@ export function parseBibTeX(bibtexContent: string): Publication[] {
 
       // Optional fields
       journal: cleanBibTeXString(tags.journal),
+      journalDisplay: tags.display_journal,
       conference: cleanBibTeXString(tags.booktitle),
       volume: tags.volume,
       issue: tags.number,
@@ -90,7 +91,7 @@ export function parseBibTeX(bibtexContent: string): Publication[] {
       preview,
 
       // Store original BibTeX (excluding custom fields)
-      bibtex: reconstructBibTeX(entry, ['selected', 'preview', 'description', 'keywords', 'code']),
+      bibtex: reconstructBibTeX(entry, ['selected', 'preview', 'description', 'keywords', 'code', 'sort_month', 'highlight_author', 'display_journal']),
     };
 
     // Clean up undefined fields

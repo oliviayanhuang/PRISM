@@ -1,3 +1,27 @@
+# Olivia's academic website
+
+本项目保存 [Olivia's HOME](https://oliviayanhuang.github.io/) 的 Next.js 开发源码。
+
+## 日常更新和预览
+
+- `content/news.toml` 增加科研动态。每条新闻填写 `date`、`content`，如有链接则填写 `url`。按希望展示的顺序保存。
+- `content/publications.bib` 更新论文和 DOI。`selected = {true}` 会让论文进入首页候选列表；首页展示最近两篇。正常填写 `month`；如果原始引用格式不含月份，可使用 `sort_month` 控制首页排序。
+- `content/bio.md`、`content/about.toml` 更新介绍与研究兴趣。
+- `content/conferences.md`、`content/manuscripts.md` 更新会议与正在撰写的论文。
+- `content/teaching.toml` 更新教学课程。
+- `content/projects.toml` 增加项目；图片存放在 `public/projects/images/`。
+- `content/blog.toml` 登记博客文章，正文放在 `content/blog/`，图片放在 `public/blog/`。
+
+使用 `.nvmrc` 指定的 Node.js 22，运行 `npm ci`，再运行 `npm run dev` 预览。发布前运行 `npm run build` 和 `npm run verify:export`。
+
+## 手动发布
+
+源码保存在 `oliviayanhuang/PRISM`。独立的 `oliviayanhuang/oliviayanhuang.github.io` 仓库保存 soundtrack 网站与 **Deploy personal website** 工作流。将源码更新合并到 PRISM `main` 后，在部署仓库的 Actions 中运行该工作流。默认构建 `main`，保留 soundtrack，并在 `publish` 被勾选时发布；取消勾选可只构建部署包。首次启用时，需在部署仓库 Settings → Pages 中把 Source 改为 GitHub Actions。
+
+部署由 Next.js 全新生成 `out/`，请通过上述内容和组件修改网站。PRISM 自带的 **Verify PRISM source** 工作流仅验证构建。
+
+---
+
 <div align="center">
   <img src="./logo.png" alt="PRISM Logo" height="100"/>
 </div>

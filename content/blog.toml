@@ -1,0 +1,41 @@
+title = "Blog"
+description = "Research notes, reflections, and works in progress."
+
+[[posts]]
+slug = "my-story-with-hanfu"
+title = "My Story with Hanfu: A Cultural Autobiography in Motion"
+description = "My story with Hanfu did not begin with putting on a piece of traditional clothing. It began with a research paper."
+category = "Culture · Personal reflection"
+author = "Olivia Yan Huang"
+thumbnail = "/papers/hanfu-dynasties.png"
+thumbnail_alt = "Hanfu styles across different dynasties"
+thumbnail_width = 2108
+thumbnail_height = 618
+source = "blog/my-story-with-hanfu.md"
+listed = true
+
+[[posts.figures]]
+image = "/blog/my-story-with-hanfu/images/hanfu-dynasties.png"
+alt = "Hanfu styles across different dynasties."
+caption = "Hanfu styles across different dynasties. Source:"
+source_url = "https://nannaia.tumblr.com/post/42640184651/evolution-of-chinese-clothing-and-cheongsam-the"
+source_label = "Nannaia, “Evolution of Chinese Clothing and Cheongsam.”"
+
+[[posts.figures]]
+image = "/blog/my-story-with-hanfu/images/hanfu-documentary.jpg"
+alt = "Filming in Hanfu with a traditional oil-paper umbrella in a bamboo grove."
+caption = "Documentary filming in Qingshan Village, Hangzhou."
+
+[[posts.figures]]
+image = "/blog/my-story-with-hanfu/images/hanfu-moma.jpg"
+alt = "At the Museum of Modern Art in New York, beside Tseng Kwong Chi’s work."
+caption = "A personal encounter with Tseng Kwong Chi’s East Meets West series."
+layout = "split"
+
+[[posts]]
+slug = "coming-soon"
+title = "First Blog Post — Coming Soon"
+description = "A placeholder for future notes and essays."
+source = "blog/coming-soon.md"
+listed = false
+layout = "text"
