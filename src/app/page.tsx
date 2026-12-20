@@ -3,6 +3,7 @@ import { getMarkdownContent, getBibtexContent, getTomlContent, getPageConfig } f
 import { parseBibTeX } from '@/lib/bibtexParser';
 import Profile from '@/components/home/Profile';
 import About from '@/components/home/About';
+import ConferencePresentations, { type ConferencePresentation } from '@/components/home/ConferencePresentations';
 import SelectedPublications from '@/components/home/SelectedPublications';
 import News, { NewsItem } from '@/components/home/News';
 import PublicationsList from '@/components/publications/PublicationsList';
@@ -15,7 +16,7 @@ import { BasePageConfig, PublicationPageConfig, TextPageConfig, CardPageConfig }
 // Define types for section config
 interface SectionConfig {
   id: string;
-  type: 'markdown' | 'publications' | 'list';
+  type: 'markdown' | 'publications' | 'list' | 'presentations';
   title?: string;
   source?: string;
   filter?: string;
@@ -23,6 +24,7 @@ interface SectionConfig {
   content?: string;
   compact?: boolean;
   publications?: Publication[];
+  presentations?: ConferencePresentation[];
   items?: NewsItem[];
 }
 
@@ -49,6 +51,10 @@ export default function Home() {
             ...section,
             content: section.source ? getMarkdownContent(section.source) : ''
           };
+        case 'presentations': {
+          const data = section.source ? getTomlContent<{ presentations: ConferencePresentation[] }>(section.source) : null;
+          return { ...section, presentations: data?.presentations || [] };
+        }
         case 'publications': {
           const bibtex = getBibtexContent('publications.bib');
           const allPubs = parseBibTeX(bibtex);
@@ -156,6 +162,14 @@ export default function Home() {
                         content={section.content || ''}
                         title={section.title}
                         compact={section.compact}
+                      />
+                    );
+                  case 'presentations':
+                    return (
+                      <ConferencePresentations
+                        key={section.id}
+                        title={section.title}
+                        presentations={section.presentations || []}
                       />
                     );
                   case 'publications':

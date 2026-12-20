@@ -19,10 +19,9 @@ limit = 2
 
 [[sections]]
 id = "conferences"
-type = "markdown"
-source = "conferences.md"
-title = "Conference Presentations & Awards"
-compact = true
+type = "presentations"
+source = "conferences.toml"
+title = "Conference Presentations"
 
 [[sections]]
 id = "manuscripts_under_review"
