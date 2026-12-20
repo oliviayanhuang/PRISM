@@ -7,7 +7,7 @@
 - `content/news.toml` 增加科研动态。每条新闻填写 `date`、`content`，如有链接则填写 `url`。按希望展示的顺序保存。
 - `content/publications.bib` 更新论文和 DOI。`selected = {true}` 会让论文进入首页候选列表；首页展示最近两篇。正常填写 `month`；如果原始引用格式不含月份，可使用 `sort_month` 控制首页排序。
 - `content/bio.md`、`content/about.toml` 更新介绍与研究兴趣。
-- `content/conferences.md`、`content/manuscripts.md` 更新会议与正在撰写的论文。
+- `content/conferences.md`、`content/manuscripts-under-review.md`、`content/manuscripts.md` 更新会议及获奖记录、在审论文与正在撰写的论文。
 - `content/teaching.toml` 更新教学课程。
 - `content/projects.toml` 增加项目；图片存放在 `public/projects/images/`。
 - `content/blog.toml` 登记博客文章，正文放在 `content/blog/`，图片放在 `public/blog/`。

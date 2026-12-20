@@ -21,7 +21,14 @@ limit = 2
 id = "conferences"
 type = "markdown"
 source = "conferences.md"
-title = "Conference Presentations"
+title = "Conference Presentations & Awards"
+compact = true
+
+[[sections]]
+id = "manuscripts_under_review"
+type = "markdown"
+source = "manuscripts-under-review.md"
+title = "Manuscripts Under Review"
 compact = true
 
 [[sections]]
