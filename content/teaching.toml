@@ -3,6 +3,18 @@ title = "Teaching"
 description = "Courses I have taught or assisted with."
 
 [[items]]
+title = "RST 335 Leisure and Consumer Culture"
+subtitle = "Teaching Assistant | Fall 2026"
+content = "**Course Description:** This course examines contemporary leisure practices within consumer society, exploring how consumption shapes leisure experiences, lifestyles, and expressions of identity across gender, social class, race, and ethnicity. Students critically examine the commodification and decommodification of leisure and apply theoretical concepts to their everyday leisure experiences.\n\n**TA Responsibilities:** Grading weekly assignments and final projects, evaluating students' application of theoretical concepts and critical analysis, and providing individualized, constructive feedback to strengthen academic writing and connect course concepts with everyday leisure practices."
+tags = ["Undergraduate", "RST"]
+
+[[items]]
+title = "RST 290 / ACE 280 Experiencing Agritourism"
+subtitle = "Teaching Assistant | Fall 2026"
+content = "**Course Description:** This course combines classroom instruction with experiential learning to explore the business, policy, and marketing dimensions of agritourism. It emphasizes environmental sustainability, sociocultural impacts, and community and economic development. Through classroom discussions and site visits, students develop critical thinking and problem-solving skills in agritourism, event management, and outdoor recreation.\n\n**TA Responsibilities:** Supporting weekly in-person instruction, monitoring student attendance, facilitating in-class and online learning activities, and leading the student consulting project. Organizing and coordinating site visits and communicating with farm owners and agritourism operators. Grading assignments and providing constructive feedback to support students' experiential learning and professional development."
+tags = ["Undergraduate", "RST / ACE", "Experiential Learning"]
+
+[[items]]
 title = "RST 242 Nature and American Culture"
 subtitle = "Teaching Assistant"
 content = "Description of the course: Designed to aid in students' understanding, appreciation, and critique of cultural meanings associated with American natural landscapes. To do so, traditional perspectives including colonial American, romantic, and science-based conservation are characterized, as well as revisionist themes aligned with gender, cultural pluralism, and societal meanings of parks and protected areas. Implications of diversity including gender and multicultural meanings toward nature are developed and provide the basis for assessing tenets of contemporary environmental policy and supporting concepts associated with community-based conservation.\n\nResponsibilities: Grading weekly assignments and final papers on time, actively participating in regular team meetings, and promptly responding to student inquiries within my assigned group."
