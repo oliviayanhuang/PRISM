@@ -6,6 +6,11 @@ id = "research"
 title = "Research"
 
 [[categories]]
+id = "digital-design-prototyping"
+title = "Digital Design & Prototyping"
+description = "Selected projects exploring digital experiences, interactive storytelling, and visitor-centered design through academic coursework and community collaboration."
+
+[[categories]]
 id = "applied-commissioned-projects"
 title = "Applied & Commissioned Projects"
 
@@ -47,6 +52,43 @@ image_alt = "Digital Nomad Families Project — illustrative project image"
 caption = "AI-generated thematic image."
 heading = "Research overview"
 points = ["Designed and conducted qualitative research on leisure, family relationships, mobility, and quality of life among digital nomad families.", "Conducted semi-structured interviews with members of 15 digital nomad families and analyzed data using reflexive thematic analysis.", "Developed scholarly outputs on home-making and belonging, family quality of life, and work–family boundaries."]
+
+[[projects]]
+slug = "curtis-orchard"
+category = "digital-design-prototyping"
+title = "Curtis Orchard: Visitor Experience & Digital Guide"
+date = "Fall 2026"
+subtitle = "Agritourism Consulting & Digital Prototyping"
+detail_subtitle = "Agritourism Consulting & Digital Prototyping"
+description = "A collaborative consulting project exploring visitor experience improvements at Curtis Orchard. The project combines agritourism research, interactive educational concepts, and an exploratory mobile guide prototype."
+tags = ["Agritourism", "Visitor Experience", "Digital Prototyping", "Community Collaboration"]
+image = "/projects/images/curtis-orchard.jpg"
+image_alt = "Curtis Orchard and Pumpkin Patch sign, fall flowers, and a pumpkin at the orchard"
+image_width = 1126
+image_height = 1461
+image_fit = "contain"
+image_background = "#0d5848"
+card_image_position = "50% 20%"
+caption = "Photograph from the cover of the Curtis Orchard Consulting Project presentation."
+source = "projects/curtis-orchard.md"
+
+[[projects]]
+slug = "love-over-time"
+category = "digital-design-prototyping"
+title = "Love, Over Time: A Relationship Soundtrack"
+date = "Fall 2026"
+subtitle = "HDFS 225: Close Relationships · Interactive Digital Storytelling"
+detail_subtitle = "HDFS 225: Close Relationships · Interactive Digital Storytelling"
+description = "An interactive storytelling project connecting music with relationship science. Ten songs across four chapters explore romantic attraction, intimacy, conflict, commitment, and companionship across the life course."
+tags = ["Relationship Science", "Digital Storytelling", "Sound Design", "Interactive Media"]
+image = "/projects/images/love-over-time.png"
+image_alt = "Illustration of a young woman holding a glowing heart with flowing ribbons, from the Love, Over Time website"
+image_width = 1536
+image_height = 1024
+image_fit = "contain"
+image_background = "#faf6ee"
+caption = "Original thematic illustration from the Love, Over Time interactive website."
+source = "projects/love-over-time.md"
 
 [[projects]]
 slug = "foshan-heritage"

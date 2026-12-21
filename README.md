@@ -9,7 +9,7 @@
 - `content/bio.md`、`content/about.toml` 更新介绍与研究兴趣。
 - `content/conferences.toml`、`content/manuscripts-under-review.md`、`content/manuscripts.md` 更新会议及获奖记录、在审论文与正在撰写的论文。会议报告可以填写 `award` 为该报告显示获奖标识。
 - `content/teaching.toml` 更新教学课程。
-- `content/projects.toml` 增加项目；图片存放在 `public/projects/images/`。
+- `content/projects.toml` 增加项目；图片存放在 `public/projects/images/`；较长的项目详情可在 `content/projects/` 编写 Markdown，再填写 `source`，公开附件放在 `public/projects/materials/`。
 - `content/blog.toml` 登记博客文章，正文放在 `content/blog/`，图片放在 `public/blog/`。
 
 使用 `.nvmrc` 指定的 Node.js 22，运行 `npm ci`，再运行 `npm run dev` 预览。发布前运行 `npm run build` 和 `npm run verify:export`。

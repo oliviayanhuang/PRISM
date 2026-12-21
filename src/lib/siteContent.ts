@@ -9,15 +9,23 @@ export interface Project {
   detail_subtitle: string;
   image: string;
   image_alt: string;
+  image_width?: number;
+  image_height?: number;
+  image_fit?: 'contain';
+  image_background?: string;
+  card_image_position?: string;
   caption: string;
-  heading: string;
-  points: string[];
+  description?: string;
+  tags?: string[];
+  source?: string;
+  heading?: string;
+  points?: string[];
 }
 
 interface ProjectsContent {
   title: string;
   description: string;
-  categories: { id: string; title: string }[];
+  categories: { id: string; title: string; description?: string }[];
   projects: Project[];
 }
 
